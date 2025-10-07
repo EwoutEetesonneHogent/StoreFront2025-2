@@ -12,23 +12,23 @@ namespace StoreFront2.API.Controllers
 	[ApiController]
 	public class CustomerController : ControllerBase
 	{
-		private readonly ICustomerRepository _repository;
-		public CustomerController(ICustomerRepository repository)
+		private readonly CustomerService _customerService;
+		public CustomerController(CustomerService service)
 		{
-			_repository = repository;
+			_customerService = service;
 		}
 		// GET: api/<CustomerController>
 		[HttpGet]
 		public ActionResult<IEnumerable<CustomerResponse>> Get()
 		{
-			return _repository.GetAll();
+			return _customerService.GetAll();
 		}
 
 		// GET api/<CustomerController>/5
 		[HttpGet("{id}")]
 		public ActionResult<CustomerResponse> Get(int id)
 		{
-			return _repository.Get(id);
+			return _customerService.Get(id);
 		}
 
 		// POST api/<CustomerController>
@@ -38,7 +38,7 @@ namespace StoreFront2.API.Controllers
 
 		public ActionResult<CustomerResponse> Post([FromBody] CustomerRequest value)
 		{
-			CustomerResponse response = _repository.Create(value);
+			CustomerResponse response = _customerService.Create(value);
 			return Ok(response);
 		}
 
@@ -46,7 +46,7 @@ namespace StoreFront2.API.Controllers
 		[HttpPut("{id}")]
 		public ActionResult Put(int id, [FromBody] CustomerRequest value)
 		{
-			_repository.Update(value, id);
+			_customerService.Update(value, id);
 			return Created();
 		}
 
@@ -54,7 +54,7 @@ namespace StoreFront2.API.Controllers
 		[HttpDelete("{id}")]
 		public ActionResult Delete(int id)
 		{
-			_repository.Delete(id);
+			_customerService.Delete(id);
 			return NoContent();
 		}
 	}
