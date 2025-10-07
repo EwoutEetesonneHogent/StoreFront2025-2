@@ -1,7 +1,8 @@
-﻿using StoreFront2.DTO.Request;
-using StoreFront2.DTO.Response;
+﻿using StoreFront2.Service;
+using StoreFront2.Service.DTO.Request;
+using StoreFront2.Service.DTO.Response;
 
-namespace StoreFront2.Repository
+namespace StoreFront2.Data
 {
 	public class CustomerRepository : ICustomerRepository
 	{

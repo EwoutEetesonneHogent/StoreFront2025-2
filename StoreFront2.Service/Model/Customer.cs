@@ -1,4 +1,4 @@
-﻿namespace StoreFront2.Model
+﻿namespace StoreFront2.Service.Model
 {
 	public record Customer
 	{

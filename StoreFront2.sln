@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36414.22 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.API", "StoreFront2\StoreFront2.API.csproj", "{97DF8D50-FADF-46F8-8F2E-E7803B6CE538}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Service", "StoreFront2.Service\StoreFront2.Service.csproj", "{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Data", "StoreFront2.Data\StoreFront2.Data.csproj", "{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{97DF8D50-FADF-46F8-8F2E-E7803B6CE538}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{97DF8D50-FADF-46F8-8F2E-E7803B6CE538}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{97DF8D50-FADF-46F8-8F2E-E7803B6CE538}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

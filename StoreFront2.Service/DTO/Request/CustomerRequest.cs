@@ -1,7 +1,7 @@
-﻿using StoreFront2.DTO.Response;
+﻿using StoreFront2.Service.DTO.Response;
 using System.ComponentModel.DataAnnotations;
 
-namespace StoreFront2.DTO.Request
+namespace StoreFront2.Service.DTO.Request
 {
 	public class CustomerRequest
 	{
@@ -18,7 +18,7 @@ namespace StoreFront2.DTO.Request
 		[EmailAddress]
 		public string Email { get; }
 
-		internal CustomerResponse Map()
+		public CustomerResponse Map()
 		{
 			return new CustomerResponse(Name, 1, Email);
 		}

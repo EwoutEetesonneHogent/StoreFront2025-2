@@ -1,7 +1,7 @@
+using StoreFront2.Data;
+using StoreFront2.Service;
 
-using StoreFront2.Repository;
-
-namespace StoreFront2
+namespace StoreFront2.API
 {
 	public class Program
 	{
