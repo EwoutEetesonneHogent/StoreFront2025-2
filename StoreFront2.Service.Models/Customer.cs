@@ -8,8 +8,16 @@
 			DateOfBirth = dateOfBirth;
 			Email = email;
 		}
-
-		public string Name { get; }
+		private string _name;
+		public string Name
+		{
+			get => _name; 
+			set
+			{
+				ArgumentNullException.ThrowIfNullOrWhiteSpace(value);
+				_name = value;
+			}
+		}
 		public DateTime DateOfBirth { get; }
 		public string Email { get; }
 	}

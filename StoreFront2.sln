@@ -1,13 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.API", "StoreFront2\StoreFront2.API.csproj", "{97DF8D50-FADF-46F8-8F2E-E7803B6CE538}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Service", "StoreFront2.Service\StoreFront2.Service.csproj", "{29E2D4F5-2DFD-47BA-8BEE-159C2CE8CBC9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Data", "StoreFront2.Data\StoreFront2.Data.csproj", "{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.API.Contracts", "StoreFront2.API.Contracts\StoreFront2.API.Contracts.csproj", "{A2A03ACD-7D30-CFD4-A41F-1A9B86A8E476}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Service.Models", "StoreFront2.Service.Models\StoreFront2.Service.Models.csproj", "{C6BEBDA5-7A2C-4267-72C4-5D2BE1A43EC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreFront2.Data.Entities", "StoreFront2.Data.Entities\StoreFront2.Data.Entities.csproj", "{F1ACCAC4-BE5A-29B3-E56A-5EB1601FFE14}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +33,18 @@ Global
 		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B55DE94D-EB78-417B-B3B5-2DB9DCF1878F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2A03ACD-7D30-CFD4-A41F-1A9B86A8E476}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2A03ACD-7D30-CFD4-A41F-1A9B86A8E476}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2A03ACD-7D30-CFD4-A41F-1A9B86A8E476}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2A03ACD-7D30-CFD4-A41F-1A9B86A8E476}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6BEBDA5-7A2C-4267-72C4-5D2BE1A43EC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6BEBDA5-7A2C-4267-72C4-5D2BE1A43EC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6BEBDA5-7A2C-4267-72C4-5D2BE1A43EC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6BEBDA5-7A2C-4267-72C4-5D2BE1A43EC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1ACCAC4-BE5A-29B3-E56A-5EB1601FFE14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1ACCAC4-BE5A-29B3-E56A-5EB1601FFE14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1ACCAC4-BE5A-29B3-E56A-5EB1601FFE14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1ACCAC4-BE5A-29B3-E56A-5EB1601FFE14}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

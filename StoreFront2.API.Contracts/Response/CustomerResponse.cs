@@ -1,6 +1,6 @@
-﻿using StoreFront2.Service.DTO.Request;
+﻿using StoreFront2.API.Contracts.Request;
 
-namespace StoreFront2.Service.DTO.Response
+namespace StoreFront2.API.Contracts.Response
 {
 	public class CustomerResponse
 	{

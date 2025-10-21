@@ -1,10 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using StoreFront2.API.Contracts.Request;
+using StoreFront2.API.Contracts.Response;
 using StoreFront2.Service;
-using StoreFront2.Service.DTO.Request;
-using StoreFront2.Service.DTO.Response;
 
 
-// For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 
 namespace StoreFront2.API.Controllers
 {

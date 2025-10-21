@@ -1,7 +1,7 @@
-﻿using StoreFront2.Service.DTO.Response;
+﻿using StoreFront2.API.Contracts.Response;
 using System.ComponentModel.DataAnnotations;
 
-namespace StoreFront2.Service.DTO.Request
+namespace StoreFront2.API.Contracts.Request
 {
 	public class CustomerRequest
 	{
